@@ -1,4 +1,4 @@
-[iphone_svodka.html](https://github.com/user-attachments/files/35943804/iphone_svodka.html)
+[index.html](https://github.com/user-attachments/files/35943903/index.html)
 <!DOCTYPE html>
 <html lang="ru">
 <head>
