@@ -80,7 +80,7 @@
 
 
 <script>
-const YA_PUBLIC_URL = "https://yadi.sk";
+const YA_PUBLIC_URL = "https://yandex.ru";
 let DATA = null;
 
 function sw(tab) {
